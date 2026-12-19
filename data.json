@@ -1953,39 +1953,39 @@
     "regions": [
       {
         "name": "Beni",
-        "shortCode": "BE"
+        "shortCode": "B"
       },
       {
         "name": "Chuquisaca",
-        "shortCode": "CH"
+        "shortCode": "H"
       },
       {
         "name": "Cochabamba",
-        "shortCode": "CB"
+        "shortCode": "C"
       },
       {
         "name": "La Paz",
-        "shortCode": "LP"
+        "shortCode": "L"
       },
       {
         "name": "Oruro",
-        "shortCode": "OR"
+        "shortCode": "O"
       },
       {
         "name": "Pando",
-        "shortCode": "PD"
+        "shortCode": "N"
       },
       {
         "name": "Potosí",
-        "shortCode": "PT"
+        "shortCode": "P"
       },
       {
         "name": "Santa Cruz",
-        "shortCode": "SC"
+        "shortCode": "S"
       },
       {
         "name": "Tarija",
-        "shortCode": "TJ"
+        "shortCode": "T"
       }
     ]
   },
@@ -3655,31 +3655,31 @@
     "regions": [
       {
         "name": "Alajuela",
-        "shortCode": "2"
+        "shortCode": "A"
       },
       {
         "name": "Cartago",
-        "shortCode": "3"
+        "shortCode": "C"
       },
       {
         "name": "Guanacaste",
-        "shortCode": "5"
+        "shortCode": "G"
       },
       {
         "name": "Heredia",
-        "shortCode": "4"
+        "shortCode": "H"
       },
       {
         "name": "Limón",
-        "shortCode": "7"
+        "shortCode": "L"
       },
       {
         "name": "Puntarenas",
-        "shortCode": "6"
+        "shortCode": "P"
       },
       {
         "name": "San José",
-        "shortCode": "1"
+        "shortCode": "SJ"
       }
     ]
   },
@@ -4527,35 +4527,35 @@
       },
       {
         "name": "Ida-Virumaa (Johvi)",
-        "shortCode": "44"
+        "shortCode": "45"
       },
       {
         "name": "Järvamaa (Paide)",
-        "shortCode": "41"
+        "shortCode": "52"
       },
       {
         "name": "Jõgevamaa (Jogeva)",
-        "shortCode": "49"
+        "shortCode": "50"
       },
       {
         "name": "Läänemaa",
-        "shortCode": "57"
+        "shortCode": "56"
       },
       {
         "name": "Lääne-Virumaa (Rakvere)",
-        "shortCode": "59"
+        "shortCode": "60"
       },
       {
         "name": "Pärnumaa (Parnu)",
-        "shortCode": "67"
+        "shortCode": "68"
       },
       {
         "name": "Põlvamaa (Polva)",
-        "shortCode": "65"
+        "shortCode": "64"
       },
       {
         "name": "Raplamaa (Rapla)",
-        "shortCode": "70"
+        "shortCode": "71"
       },
       {
         "name": "Saaremaa (Kuessaare)",
@@ -4563,11 +4563,11 @@
       },
       {
         "name": "Tartumaa (Tartu)",
-        "shortCode": "78"
+        "shortCode": "79"
       },
       {
         "name": "Valgamaa (Valga)",
-        "shortCode": "82"
+        "shortCode": "81"
       },
       {
         "name": "Viljandimaa (Viljandi)",
@@ -4575,7 +4575,7 @@
       },
       {
         "name": "Võrumaa (Voru)",
-        "shortCode": "86"
+        "shortCode": "87"
       }
     ]
   },
@@ -5402,91 +5402,91 @@
     "regions": [
       {
         "name": "Alta Verapaz",
-        "shortCode": "AV"
+        "shortCode": "16"
       },
       {
         "name": "Baja Verapaz",
-        "shortCode": "BV"
+        "shortCode": "15"
       },
       {
         "name": "Chimaltenango",
-        "shortCode": "CM"
+        "shortCode": "04"
       },
       {
         "name": "Chiquimula",
-        "shortCode": "CQ"
+        "shortCode": "20"
       },
       {
         "name": "El Progreso",
-        "shortCode": "PR"
+        "shortCode": "02"
       },
       {
         "name": "Escuintla",
-        "shortCode": "ES"
+        "shortCode": "05"
       },
       {
         "name": "Guatemala",
-        "shortCode": "GU"
+        "shortCode": "01"
       },
       {
         "name": "Huehuetenango",
-        "shortCode": "HU"
+        "shortCode": "13"
       },
       {
         "name": "Izabal",
-        "shortCode": "IZ"
+        "shortCode": "18"
       },
       {
         "name": "Jalapa",
-        "shortCode": "JA"
+        "shortCode": "21"
       },
       {
         "name": "Jutiapa",
-        "shortCode": "JU"
+        "shortCode": "22"
       },
       {
         "name": "Petén",
-        "shortCode": "PE"
+        "shortCode": "17"
       },
       {
         "name": "Quetzaltenango",
-        "shortCode": "QZ"
+        "shortCode": "09"
       },
       {
         "name": "Quiché",
-        "shortCode": "QC"
+        "shortCode": "14"
       },
       {
         "name": "Retalhuleu",
-        "shortCode": "Re"
+        "shortCode": "11"
       },
       {
         "name": "Sacatepéquez",
-        "shortCode": "SA"
+        "shortCode": "03"
       },
       {
         "name": "San Marcos",
-        "shortCode": "SM"
+        "shortCode": "12"
       },
       {
         "name": "Santa Rosa",
-        "shortCode": "SR"
+        "shortCode": "06"
       },
       {
         "name": "Sololá",
-        "shortCode": "SO"
+        "shortCode": "07"
       },
       {
         "name": "Suchitepéquez",
-        "shortCode": "SU"
+        "shortCode": "10"
       },
       {
         "name": "Totonicapán",
-        "shortCode": "TO"
+        "shortCode": "08"
       },
       {
         "name": "Zacapa",
-        "shortCode": "ZA"
+        "shortCode": "19"
       }
     ]
   },
@@ -10691,32 +10691,32 @@
     "countryShortCode": "NP",
     "regions": [
       {
-        "name": "Province No. 1",
-        "shortCode": "1"
+        "name": "Koshi Province",
+        "shortCode": "P1"
       },
       {
         "name": "Madhesh Province",
-        "shortCode": "2"
+        "shortCode": "P2"
       },
       {
         "name": "Bagmati Province",
-        "shortCode": "3"
+        "shortCode": "P3"
       },
       {
         "name": "Gandaki Province",
-        "shortCode": "4"
+        "shortCode": "P4"
       },
       {
         "name": "Lumbini Province",
-        "shortCode": "5"
+        "shortCode": "P5"
       },
       {
         "name": "Karnali Province",
-        "shortCode": "6"
+        "shortCode": "P6"
       },
       {
         "name": "Sudurpashchim Province",
-        "shortCode": "7"
+        "shortCode": "P7"
       }
     ]
   },
@@ -14540,11 +14540,11 @@
       },
       {
         "name": "Gauteng",
-        "shortCode": "GT"
+        "shortCode": "GP"
       },
       {
         "name": "KwaZulu-Natal",
-        "shortCode": "NL"
+        "shortCode": "KZN"
       },
       {
         "name": "Limpopo",
@@ -18812,15 +18812,15 @@
     "regions": [
       {
         "name": "Alo",
-        "shortCode": "ALO"
+        "shortCode": "AL"
       },
       {
         "name": "Sigave",
-        "shortCode": "SIG"
+        "shortCode": "SG"
       },
       {
         "name": "Wallis",
-        "shortCode": "WAL"
+        "shortCode": "UV"
       }
     ]
   },

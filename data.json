@@ -2034,8 +2034,24 @@
         "shortCode": "CE"
       },
       {
+        "name": "Chobe",
+        "shortCode": "CH"
+      },
+      {
+        "name": "Francistown",
+        "shortCode": "FR"
+      },
+      {
+        "name": "Gaborone",
+        "shortCode": "GA"
+      },
+      {
         "name": "Ghanzi",
         "shortCode": "GH"
+      },
+      {
+        "name": "Jwaneng",
+        "shortCode": "JW"
       },
       {
         "name": "Kgalagadi",
@@ -2050,6 +2066,10 @@
         "shortCode": "KW"
       },
       {
+        "name": "Lobatse",
+        "shortCode": "LO"
+      },
+      {
         "name": "North West",
         "shortCode": "NW"
       },
@@ -2058,12 +2078,20 @@
         "shortCode": "NE"
       },
       {
+        "name": "Selibe Phikwe",
+        "shortCode": "SP"
+      },
+      {
         "name": "South East",
         "shortCode": "SE"
       },
       {
         "name": "Southern",
         "shortCode": "SO"
+      },
+      {
+        "name": "Sowa Town",
+        "shortCode": "ST"
       }
     ]
   },
@@ -4468,6 +4496,10 @@
       {
         "name": "Centro Sur",
         "shortCode": "CS"
+      },
+      {
+        "name": "Djibloho",
+        "shortCode": "DJ"
       },
       {
         "name": "Kié-Ntem",
@@ -7590,6 +7622,10 @@
         "shortCode": "O"
       },
       {
+        "name": "Osh Shaary",
+        "shortCode": "GO"
+      },
+      {
         "name": "Talas Oblasty",
         "shortCode": "T"
       },
@@ -7654,6 +7690,10 @@
       {
         "name": "Vientiane",
         "shortCode": "VI"
+      },
+      {
+        "name": "Vientiane Prefecture",
+        "shortCode": "VT"
       },
       {
         "name": "Xaignabouli",
@@ -15423,6 +15463,10 @@
         "shortCode": "KT"
       },
       {
+        "name": "Nohiyahoi Tobei Jumhurí",
+        "shortCode": "RA"
+      },
+      {
         "name": "Sughd",
         "shortCode": "SU"
       }
@@ -18861,6 +18905,10 @@
       {
         "name": "'Adan",
         "shortCode": "AD"
+      },
+      {
+        "name": "Amānat al 'Āşimah",
+        "shortCode": "SA"
       },
       {
         "name": "Arkhabīl Suquţrá",

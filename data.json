@@ -4134,40 +4134,132 @@
     "countryShortCode": "DO",
     "regions": [
       {
-        "name": "Cibao Central",
+        "name": "Azua",
         "shortCode": "02"
       },
       {
-        "name": "Del Valle",
-        "shortCode": "37"
+        "name": "Baoruco",
+        "shortCode": "03"
+      },
+      {
+        "name": "Barahona",
+        "shortCode": "04"
+      },
+      {
+        "name": "Dajabón",
+        "shortCode": "05"
       },
       {
         "name": "Distrito Nacional",
         "shortCode": "01"
       },
       {
-        "name": "Enriquillo",
-        "shortCode": "38"
+        "name": "Duarte",
+        "shortCode": "06"
       },
       {
-        "name": "Norcentral",
-        "shortCode": "04"
+        "name": "El Seibo",
+        "shortCode": "08"
       },
       {
-        "name": "Nordeste",
-        "shortCode": "33"
+        "name": "Elías Piña",
+        "shortCode": "07"
       },
       {
-        "name": "Noroeste",
-        "shortCode": "34"
+        "name": "Espaillat",
+        "shortCode": "09"
       },
       {
-        "name": "Norte",
-        "shortCode": "35"
+        "name": "Hato Mayor",
+        "shortCode": "30"
       },
       {
-        "name": "Valdesia",
-        "shortCode": "42"
+        "name": "Hermanas Mirabal",
+        "shortCode": "19"
+      },
+      {
+        "name": "Independencia",
+        "shortCode": "10"
+      },
+      {
+        "name": "La Altagracia",
+        "shortCode": "11"
+      },
+      {
+        "name": "La Romana",
+        "shortCode": "12"
+      },
+      {
+        "name": "La Vega",
+        "shortCode": "13"
+      },
+      {
+        "name": "María Trinidad Sánchez",
+        "shortCode": "14"
+      },
+      {
+        "name": "Monseñor Nouel",
+        "shortCode": "28"
+      },
+      {
+        "name": "Monte Cristi",
+        "shortCode": "15"
+      },
+      {
+        "name": "Monte Plata",
+        "shortCode": "29"
+      },
+      {
+        "name": "Pedernales",
+        "shortCode": "16"
+      },
+      {
+        "name": "Peravia",
+        "shortCode": "17"
+      },
+      {
+        "name": "Puerto Plata",
+        "shortCode": "18"
+      },
+      {
+        "name": "Samaná",
+        "shortCode": "20"
+      },
+      {
+        "name": "San Cristóbal",
+        "shortCode": "21"
+      },
+      {
+        "name": "San José de Ocoa",
+        "shortCode": "31"
+      },
+      {
+        "name": "San Juan",
+        "shortCode": "22"
+      },
+      {
+        "name": "San Pedro de Macorís",
+        "shortCode": "23"
+      },
+      {
+        "name": "Sánchez Ramírez",
+        "shortCode": "24"
+      },
+      {
+        "name": "Santiago",
+        "shortCode": "25"
+      },
+      {
+        "name": "Santiago Rodríguez",
+        "shortCode": "26"
+      },
+      {
+        "name": "Santo Domingo",
+        "shortCode": "32"
+      },
+      {
+        "name": "Valverde",
+        "shortCode": "27"
       }
     ]
   },

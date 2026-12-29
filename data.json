@@ -9083,12 +9083,16 @@
         "shortCode": "MZ"
       },
       {
-        "name": "Nkhata Bay",
+        "name": "Neno",
         "shortCode": "NE"
       },
       {
-        "name": "Nkhotakota",
+        "name": "Nkhata Bay",
         "shortCode": "NB"
+      },
+      {
+        "name": "Nkhotakota",
+        "shortCode": "NK"
       },
       {
         "name": "Nsanje",
@@ -9326,11 +9330,11 @@
       },
       {
         "name": "Taoudénit",
-        "shortCode": "9"
+        "shortCode": "10"
       },
       {
         "name": "Ménaka",
-        "shortCode": "10"
+        "shortCode": "9"
       }
     ]
   },
@@ -10469,11 +10473,11 @@
       },
       {
         "name": "Plužine",
-        "shortCode": "14"
+        "shortCode": "15"
       },
       {
         "name": "Pljevlja",
-        "shortCode": "15"
+        "shortCode": "14"
       },
       {
         "name": "Podgorica",
@@ -16714,7 +16718,7 @@
     "regions": [
       {
         "name": "Abim",
-        "shortCode": "317"
+        "shortCode": "314"
       },
       {
         "name": "Adjumani",
@@ -16722,7 +16726,7 @@
       },
       {
         "name": "Amolatar",
-        "shortCode": "314"
+        "shortCode": "315"
       },
       {
         "name": "Amuria",
@@ -16730,7 +16734,7 @@
       },
       {
         "name": "Amuru",
-        "shortCode": "319"
+        "shortCode": "316"
       },
       {
         "name": "Apac",
@@ -16746,7 +16750,7 @@
       },
       {
         "name": "Bududa",
-        "shortCode": "223"
+        "shortCode": "218"
       },
       {
         "name": "Bugiri",
@@ -16754,15 +16758,15 @@
       },
       {
         "name": "Bukedea",
-        "shortCode": "224"
+        "shortCode": "219"
       },
       {
         "name": "Bukwa",
-        "shortCode": "218"
+        "shortCode": "220"
       },
       {
         "name": "Buliisa",
-        "shortCode": "419"
+        "shortCode": "416"
       },
       {
         "name": "Bundibugyo",
@@ -16778,11 +16782,11 @@
       },
       {
         "name": "Butaleja",
-        "shortCode": "219"
+        "shortCode": "221"
       },
       {
         "name": "Dokolo",
-        "shortCode": "318"
+        "shortCode": "317"
       },
       {
         "name": "Gulu",
@@ -16794,7 +16798,7 @@
       },
       {
         "name": "Ibanda",
-        "shortCode": "416"
+        "shortCode": "417"
       },
       {
         "name": "Iganga",
@@ -16802,7 +16806,7 @@
       },
       {
         "name": "Isingiro",
-        "shortCode": "417"
+        "shortCode": "418"
       },
       {
         "name": "Jinja",
@@ -16810,7 +16814,7 @@
       },
       {
         "name": "Kaabong",
-        "shortCode": "315"
+        "shortCode": "318"
       },
       {
         "name": "Kabale",
@@ -16830,7 +16834,7 @@
       },
       {
         "name": "Kaliro",
-        "shortCode": "220"
+        "shortCode": "222"
       },
       {
         "name": "Kampala",
@@ -16874,7 +16878,7 @@
       },
       {
         "name": "Kiruhura",
-        "shortCode": "418"
+        "shortCode": "419"
       },
       {
         "name": "Kisoro",
@@ -16886,7 +16890,7 @@
       },
       {
         "name": "Koboko",
-        "shortCode": "316"
+        "shortCode": "319"
       },
       {
         "name": "Kotido",
@@ -16910,7 +16914,7 @@
       },
       {
         "name": "Lyantonde",
-        "shortCode": "116"
+        "shortCode": "114"
       },
       {
         "name": "Luuka",
@@ -16918,7 +16922,7 @@
       },
       {
         "name": "Manafwa",
-        "shortCode": "221"
+        "shortCode": "223"
       },
       {
         "name": "Maracha",
@@ -16946,7 +16950,7 @@
       },
       {
         "name": "Mityana",
-        "shortCode": "114"
+        "shortCode": "115"
       },
       {
         "name": "Moroto",
@@ -16974,7 +16978,7 @@
       },
       {
         "name": "Nakaseke",
-        "shortCode": "115"
+        "shortCode": "116"
       },
       {
         "name": "Nakasongola",
@@ -16982,7 +16986,7 @@
       },
       {
         "name": "Namutumba",
-        "shortCode": "222"
+        "shortCode": "224"
       },
       {
         "name": "Nebbi",

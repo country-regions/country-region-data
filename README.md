@@ -123,6 +123,7 @@ in their package.json files to get the latest content so updates would be manual
 reserving major version changes for breaking changes in the exported data model, or anything that would (or may) require
 refactoring how the data is consumed.
 
+- `4.2.0` - Dec 28, 2026 - Updated ISO 3166-2 region names and codes across the dataset, including updates for Kazakhstan, Ethiopia, Norway, North Macedonia, South Korea, Indonesia, Oman, the Dominican Republic and the Philippines. Also added missing regions and fixed incorrect region codes. Thanks [geographybuff](https://github.com/geographybuff), [wonjangcloud9](https://github.com/wonjangcloud9), [FSA-G](https://github.com/FSA-G), [taza-ae](https://github.com/taza-ae), [Ishaan3H](https://github.com/Ishaan3H), [princewagan](https://github.com/princewagan) and [codemaster844](https://github.com/codemaster844)!
 - `4.1.0` - Feb 5, 2026 - Uganda regions updated. Thanks [mxmgorin](https://github.com/mxmgorin)!
 - `4.0.0` - Nov 23, 2025 - Thanks [mattrubin](https://github.com/mattrubin)!
 - **Breaking change**: the UMD export format has now been standardized to the same as ESM. This was incorrect in v3.x, so the

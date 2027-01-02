@@ -3590,48 +3590,108 @@
     "countryShortCode": "CD",
     "regions": [
       {
-        "name": "Bandundu",
-        "shortCode": "BN"
-      },
-      {
-        "name": "Bas-Congo",
-        "shortCode": "BC"
+        "name": "Bas-Uélé",
+        "shortCode": "BU"
       },
       {
         "name": "Équateur",
         "shortCode": "EQ"
       },
       {
-        "name": "Kasaï-Occidental",
+        "name": "Haut-Katanga",
+        "shortCode": "HK"
+      },
+      {
+        "name": "Haut-Lomami",
+        "shortCode": "HL"
+      },
+      {
+        "name": "Haut-Uélé",
+        "shortCode": "HU"
+      },
+      {
+        "name": "Ituri",
+        "shortCode": "IT"
+      },
+      {
+        "name": "Kasaï",
+        "shortCode": "KS"
+      },
+      {
+        "name": "Kasaï Central",
+        "shortCode": "KC"
+      },
+      {
+        "name": "Kasaï Oriental",
         "shortCode": "KE"
-      },
-      {
-        "name": "Kasaï-Oriental",
-        "shortCode": "KW"
-      },
-      {
-        "name": "Katanga",
-        "shortCode": "KA"
       },
       {
         "name": "Kinshasa",
         "shortCode": "KN"
       },
       {
+        "name": "Kongo Central",
+        "shortCode": "BC"
+      },
+      {
+        "name": "Kwango",
+        "shortCode": "KG"
+      },
+      {
+        "name": "Kwilu",
+        "shortCode": "KL"
+      },
+      {
+        "name": "Lomami",
+        "shortCode": "LO"
+      },
+      {
+        "name": "Lualaba",
+        "shortCode": "LU"
+      },
+      {
+        "name": "Mai-Ndombe",
+        "shortCode": "MN"
+      },
+      {
         "name": "Maniema",
         "shortCode": "MA"
+      },
+      {
+        "name": "Mongala",
+        "shortCode": "MO"
       },
       {
         "name": "Nord-Kivu",
         "shortCode": "NK"
       },
       {
-        "name": "Orientale",
-        "shortCode": "OR"
+        "name": "Nord-Ubangi",
+        "shortCode": "NU"
+      },
+      {
+        "name": "Sankuru",
+        "shortCode": "SA"
       },
       {
         "name": "Sud-Kivu",
         "shortCode": "SK"
+      },
+      {
+        "name": "Sud-Ubangi",
+        "shortCode": "SU"
+      },
+      {
+        "name": "Tanganyika",
+        "shortCode": "TA"
+      },
+      {
+        "name": "Tshopo",
+        "shortCode": "TO"
+      },
+      {
+        "name": "Tshuapa",
+        "shortCode": "TU"
       }
     ]
   },
